@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лазер вместо фотолитографии: как будем делать платы — 404tur</title>
+<meta name="description" content="У заказчика есть лазерный гравер. Проверили, что он может — и что не может.">
+<link rel="icon" href="../img/logo_patch.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+      </span>
+    </a>
+    <nav><a href="../index.html">Главная</a><a href="../journal.html">Журнал</a><a href="../news.html">Новости</a><a href="../about.html">О проекте</a><a href="../contact.html">Связь</a><a class="lang" href="../en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<article class="record">
+  <div class="wrap narrow">
+    <a class="back" href="../journal.html">← Журнал</a>
+    <h1>Лазер вместо фотолитографии: как будем делать платы</h1>
+    <time class="record-date">2026-12-21</time>
+    <p class="record-lead">У заказчика есть лазерный гравер. Проверили, что он может — и что не может.</p>
+    <div class="record-body"><p>Заказчик предложил: зачем травить плату, если можно вырезать всё лазером? Проверили. Ответ оказался неожиданным.</p>
+<h2>Лазер не режет медь</h2>
+<p>Медь отражает <strong>95 %</strong> синего света (450 нм). Лазер такой мощности просто нагреет поверхность и окислит её — но не прорежет.</p>
+<p>Чтобы резать медь, нужен CO₂-лазер (10 600 нм) — он медь поглощает.</p>
+<h2>Но идея правильная</h2>
+<p>Лазер <strong>заменяет фотолитографию</strong>. Обычный путь: нанести фоторезист, наложить шаблон, засветить УФ-лампой, проявить. С лазером всё проще:</p>
+<ul><li>нанести защитный лак;</li><li>лазер выжигает лак там, где медь не нужна;</li><li>травить.</li></ul>
+<p>Три шага вместо пяти. Не нужны фотошаблон, УФ-лампа и проявитель. Быстрее и точнее, чем шаблон из принтера.</p>
+<blockquote>Травление всё равно нужно. Лазер убирает защитный слой, но медь удаляет &gt; только химия.</blockquote>
+<h2>Что это меняет в деталях</h2>
+<p>Лазер даёт минимальный зазор около <strong>0.4 мм</strong>. Значит мелкие корпуса — LQFP, TSSOP, MSOP с шагом 0.5 мм — не сделать.</p>
+<p>Решение: <strong>перейти на крупные корпуса</strong>.</p>
+<table><thead><tr><th>Было</th><th>Стало</th></tr></thead><tbody><tr><td>Микроконтроллер чипом (шаг 0.5 мм)</td><td>Готовый модуль (шаг 2.54 мм)</td></tr><tr><td>Усилитель TSSOP (шаг 0.65 мм)</td><td>SOIC (шаг 1.27 мм)</td></tr><tr><td>Драйвер MSOP (шаг 0.5 мм)</td><td>SOIC (шаг 1.27 мм)</td></tr></tbody></table>
+<h2>Неожиданный бонус</h2>
+<p>Крупные корпуса <strong>легче паять вручную</strong>, проще заменить и меньше брака. То есть переход на них полезен и без лазера.</p>
+<h2>Что дальше</h2>
+<p>Развести плату под эти ограничения и изготовить пробную. Если получится — следующие платы делаем так же, не заказывая на производстве.</p></div>
+    <div class="record-nav"><a href="08-progress.html">← Тридцать пять процентов: где мы сейчас</a><a href="10-hopper-angle.html">Вибрация вместо угла: почему бак стал ниже на 40 мм →</a></div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="../contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>

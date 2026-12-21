@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404tur — автономная страйкбольная турель</title>
+<meta name="description" content="Открытый проект автономной страйкбольной турели: машинное зрение, своя электроника, гирбокс M249.">
+<link rel="icon" href="img/logo_patch.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+      </span>
+    </a>
+    <nav><a href="index.html" class="active">Главная</a><a href="journal.html">Журнал</a><a href="news.html">Новости</a><a href="about.html">О проекте</a><a href="contact.html">Связь</a><a class="lang" href="en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img src="img/logo.png" alt="404tur" class="hero-logo">
+    <h1>Автономная турель,<br>которая <em>сама находит цель</em></h1>
+    <p>Проект СТ-1: страйкбольная турель на гирбоксе M249 с машинным зрением,
+    собственной электроникой и управлением с телефона. Здесь — как идёт
+    разработка.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="journal.html">Читать журнал</a>
+      <a class="btn" href="about.html">О проекте</a>
+    </div>
+  </div>
+</div>
+
+<div class="ai-banner">
+  <div class="wrap">
+    <span class="ai-mark">ИИ</span>
+    <p><strong>Проект разрабатывается с максимальным применением
+    искусственного интеллекта.</strong> ИИ ведёт расчёты, проектирует
+    электронику и механику, пишет прошивку и проверяет собственные решения
+    на ошибки. Человек ставит задачи и принимает решения.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Что это</h2>
+    <p class="lead">Турель наводится сама, различает своих и чужих, ведёт
+    запись и управляется с Android-телефона. Внутри — стандартный гирбокс
+    M249 и собственная плата управления. Проект открытый: показываем
+    процесс, но не выкладываем чертежи и спецификацию.</p>
+    <div class="table-scroll"><table><thead><tr><th>Параметр</th><th>Значение</th><th>Примечание</th></tr></thead><tbody><tr><td>Энергия выстрела</td><td><strong>до 2.0 Дж</strong></td><td>шар 0.30 г, настраивается</td></tr><tr><td>Скорость вылета</td><td><strong>до 460 FPS</strong></td><td>при 0.20 г; зависит от пружины</td></tr><tr><td>Дистанция обнаружения</td><td><strong>до 70 м</strong></td><td>ведение цели без стрельбы</td></tr><tr><td>Дистанция стрельбы</td><td><strong>до 40 м</strong></td><td>минимум задаётся таблицей</td></tr><tr><td>Минимальная дистанция</td><td><strong>от 5 м</strong></td><td>растёт с энергией шара</td></tr><tr><td>Темп стрельбы</td><td><strong>до 900 выстр/мин</strong></td><td>15 в секунду</td></tr><tr><td>Ночная дистанция</td><td><strong>до 25 м</strong></td><td>0.20 г, ≤105 м/с, 1.10 Дж</td></tr><tr><td>Порог поражения</td><td><strong>3–5 попаданий</strong></td><td>настраивается</td></tr><tr><td>Сектор наведения</td><td><strong>до 180°</strong></td><td>по азимуту</td></tr><tr><td>Угол места</td><td><strong>от −10° до +45°</strong></td><td>по вертикали</td></tr><tr><td>Точность наведения</td><td><strong>до 0.2°</strong></td><td>по каждой оси</td></tr><tr><td>Скорость наведения</td><td><strong>до 240 °/с</strong></td><td>азимут</td></tr><tr><td>Время разворота</td><td><strong>до 1.5 с</strong></td><td>на полный сектор</td></tr><tr><td>Ёмкость бака</td><td><strong>до 3500 шаров</strong></td><td>плоский бак с наклоном</td></tr><tr><td>Питание</td><td><strong>3S, 11.1 В</strong></td><td>Li-Ion или LiPo</td></tr><tr><td>Время автономной работы</td><td><strong>до 8 ч</strong></td><td>в режиме дежурства</td></tr><tr><td>Вес качалки</td><td><strong>до 3 кг</strong></td><td>с полным баком</td></tr><tr><td>Класс защиты</td><td><strong>до IP65</strong></td><td>корпус и оптика</td></tr><tr><td>Рабочая температура</td><td><strong>от −20 °C до +50 °C</strong></td><td>электроника</td></tr><tr><td>Камеры наведения</td><td><strong>2 шт, global shutter</strong></td><td>широкая и узкая</td></tr><tr><td>Камера обзора</td><td><strong>1 шт, IP</strong></td><td>с ИК-подсветкой</td></tr><tr><td>Каналы контроля</td><td><strong>4</strong></td><td>ток, АКБ, шестерня, ствол</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Как это выглядит</h2>
+    <p class="lead">Модели построены в CAD. Показаны корпус, компоновка
+    узлов и узел подачи шаров.</p>
+    <div class="gallery"><figure class="shot">
+  <img src="img/logo.png" alt="Логотип изделия (стиль хай-тек)" loading="lazy">
+  <figcaption>Логотип изделия (стиль хай-тек)</figcaption>
+</figure><figure class="shot">
+  <img src="img/case_side.png" alt="Корпус: вид сбоку" loading="lazy">
+  <figcaption>Корпус: вид сбоку</figcaption>
+</figure><figure class="shot">
+  <img src="img/case_front.png" alt="Корпус: вид спереди" loading="lazy">
+  <figcaption>Корпус: вид спереди</figcaption>
+</figure><figure class="shot">
+  <img src="img/turret_side.png" alt="Компоновка узлов" loading="lazy">
+  <figcaption>Компоновка узлов</figcaption>
+</figure><figure class="shot">
+  <img src="img/hopper_side.png" alt="Бак шаров с наклонным дном" loading="lazy">
+  <figcaption>Бак шаров с наклонным дном</figcaption>
+</figure><figure class="shot">
+  <img src="img/throat.png" alt="Горловина с отсекателем" loading="lazy">
+  <figcaption>Горловина с отсекателем</figcaption>
+</figure></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Ход разработки</h2>
+    <div class="status"><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Исследование и расчёты</span>
+  <span class="step-mark">90%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Баллистика и зрение</span>
+  <span class="step-mark">60%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Прошивка предохранителей</span>
+  <span class="step-mark">70%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Габариты гирбокса M249</span>
+  <span class="step-mark">100%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Бак и горловина</span>
+  <span class="step-mark">60%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Своя плата управления</span>
+  <span class="step-mark">35%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Механика осей</span>
+  <span class="step-mark">25%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Корпус изделия</span>
+  <span class="step-mark">15%</span>
+</div><div class="step todo">
+  <span class="dot todo"></span>
+  <span class="step-name">Приложение Android</span>
+  <span class="step-mark">0%</span>
+</div><div class="step todo">
+  <span class="dot todo"></span>
+  <span class="step-name">Сервисное ПО</span>
+  <span class="step-mark">0%</span>
+</div></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Новости</h2>
+    <div class="news-item">
+  <time>2026-12-21</time>
+  <h3>Трассировка платы управления выполнена</h3>
+  <p>Разведены все цепи: измерение тока, активный тормоз, датчики. Зазоры проверены численно — пересечений между цепями нет.</p>
+</div><div class="news-item">
+  <time>2026-12-21</time>
+  <h3>Платы будем делать сами</h3>
+  <p>Проверили лазерный гравер: медь он не режет, но заменяет фотолитографию. Перешли на крупные корпуса — их проще паять.</p>
+</div><div class="news-item">
+  <time>2026-12-21</time>
+  <h3>Бак стал ниже на 40 мм</h3>
+  <p>Заказчик предложил учесть вибрацию гирбокса. Расчёт подтвердил: угол наклона снижен с 30° до 12°.</p>
+</div>
+    <p style="margin-top:20px"><a class="link" href="news.html">Все новости →</a></p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Последние записи журнала</h2>
+    <div class="grid"><a class="card" href="records/03-m249-problem.html">
+  <time>2026-12-21</time>
+  <h3>Проблема M249 и как она решилась</h3>
+  <p>Под родной пулемётный гирбокс нет ни одного готового электронного блока. Нашли выход.</p>
+  <span class="more">Читать →</span>
+</a><a class="card" href="records/04-armv.html">
+  <time>2026-12-21</time>
+  <h3>Arm-V определяет выстрел не по току</h3>
+  <p>Разобрали инструкцию производителя. Нашли неожиданное: они измеряют просадку напряжения, а не ток.</p>
+  <span class="more">Читать →</span>
+</a><a class="card" href="records/05-tappet-sensor.html">
+  <time>2026-12-21</time>
+  <h3>Датчик цикла: оптику заменили на магнит</h3>
+  <p>Оптический датчик шестерни капризен. Нашли решение проще — магнит на таппет-плейте.</p>
+  <span class="more">Читать →</span>
+</a><a class="card" href="records/06-feed.html">
+  <time>2026-12-21</time>
+  <h3>Подача шаров: от гравитации к простому решению</h3>
+  <p>Проверили идею подачи самотёком. Расчёт показал ошибку в моих же выводах.</p>
+  <span class="more">Читать →</span>
+</a><a class="card" href="records/07-cad.html">
+  <time>2026-12-21</time>
+  <h3>Нашли CAD-модель гирбокса M249</h3>
+  <p>Точная STEP-модель «кирпича». Габариты совпали с исследованием по всем трём осям.</p>
+  <span class="more">Читать →</span>
+</a><a class="card" href="records/08-progress.html">
+  <time>2026-12-21</time>
+  <h3>Тридцать пять процентов: где мы сейчас</h3>
+  <p>Промежуточный отчёт. Что сделано, что в работе и почему изделие пока не собрано.</p>
+  <span class="more">Читать →</span>
+</a></div>
+    <p style="margin-top:24px"><a class="link" href="journal.html">Все записи →</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>
