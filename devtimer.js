@@ -2,8 +2,8 @@
   // Чистое время разработки: суммарная длительность кластеров активности
   // (изменения файлов; разрыв > 30 минут = пауза). Обновляется скриптом
   // tools/обновить_таймер_сайта.py, не тикает по календарю.
-  var ACTIVE_SECONDS = 74839;
-  var AS_OF = "2026-12-22 18:57";
+  var ACTIVE_SECONDS = 79207;
+  var AS_OF = "2026-12-22 22:31";
   var ru = document.documentElement.lang !== "en";
   function fmt(sec){
     var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=sec%60;
