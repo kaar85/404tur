@@ -4,9 +4,29 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>О проекте — 404tur</title>
-<meta name="description" content="Открытый проект автономной страйкбольной турели: машинное зрение, своя электроника, гирбокс M249.">
+<meta name="description" content="О проекте 404tur: автономная страйкбольная турель, машинное зрение, своя электроника.">
 <link rel="icon" href="img/logo_patch.png">
 <link rel="stylesheet" href="style.css">
+<style>
+.hero-split { padding: 46px 0 40px; }
+.hero-grid { display:grid; grid-template-columns: 1.05fr .95fr; gap:36px; align-items:center; }
+.eyebrow { color:var(--accent); font-weight:700; letter-spacing:.08em; text-transform:uppercase; font-size:12px; }
+.hero-render { width:100%; border-radius:16px; border:1px solid var(--line); box-shadow:0 20px 60px rgba(0,0,0,.45); background:#0d0f12; }
+.hero-split h1 { font-size:44px; line-height:1.08; margin:12px 0 16px; }
+.stats { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:8px 0 0; }
+.stat { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px 18px; }
+.stat b { display:block; color:var(--accent); font-size:28px; line-height:1.1; }
+.stat span { color:var(--gray); font-size:13px; }
+.cards3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin:22px 0 0; }
+.cardx { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+.cardx h3 { margin:0 0 8px; }
+.cardx p { margin:0; color:var(--gray); }
+.cta { padding:40px 0; text-align:center; }
+.cta h2 { margin-top:0; }
+.caption { color:var(--gray); font-size:13px; text-align:center; margin:10px 0 0; }
+.badge { display:inline-block; border:1px solid var(--line); border-radius:999px; padding:4px 10px; font-size:12px; color:var(--gray); margin:0 6px 6px 0; }
+@media (max-width: 820px) { .hero-grid { grid-template-columns:1fr; } .hero-split h1 { font-size:34px; } .stats { grid-template-columns:repeat(2,1fr); } }
+</style>
 </head>
 <body>
 <header>
@@ -24,8 +44,10 @@
 
 <div class="hero small">
   <div class="wrap">
-    <h1>О проекте</h1>
-    <p>Кто делает, зачем и как.</p>
+    <span class="eyebrow">О проекте</span>
+    <h1>Турель, которую строит команда 404</h1>
+    <p>Автономная страйкбольная турель: машинное зрение, своя электроника,
+    гирбокс M249 — и разработка, открытая для наблюдения.</p>
   </div>
 </div>
 
@@ -71,6 +93,26 @@
       датчика, нет данных — стрельба запрещена.</li>
     </ul>
 
+    <h2>Как мы работаем</h2>
+    <p class="lead">Каждый этап проходит цепочку: расчёт → решение →
+    независимая проверка → запись в журнал. Ревизоры ищут ошибки в
+    собственных же решениях — и находят: только за один день проверка
+    поймала 16 скрытых замыканий на плате, сплошной «бак» вместо ванны
+    и перевёрнутую эвольвенту зубьев.</p>
+    <div class="stats">
+      <div class="stat"><b>118+</b><span>коммитов в git</span></div>
+      <div class="stat"><b>12</b><span>записей журнала</span></div>
+      <div class="stat"><b>49</b><span>деталей своей платы ETU</span></div>
+      <div class="stat"><b>0</b><span>ошибок по меди (DRC)</span></div>
+    </div>
+
+    <h2>Где мы сейчас</h2>
+    <p class="lead">Электроника спроектирована: плата ETU уменьшена до
+    110×75 мм, KiCad DRC чист по меди. Спроектированы свои узлы поворота
+    (2×30205 + зубчатый венец, 2×6001ZZ для оси места); макет Heavy —
+    683 × 278 × 331 мм. Бак v2 — полая ванна. Впереди: прошивка, первый
+    образец платы, печать узлов и испытания.</p>
+
     <h2>Кто делает</h2>
     <p class="lead">Проект ведёт страйкбольная команда <strong>404</strong>.
     Разработка идёт с максимальным применением искусственного интеллекта:
@@ -79,6 +121,10 @@
     принимает решения и испытывает изделие.</p>
 
     <div class="gallery">
+      <figure class="shot">
+  <img src="img/render_heavy.png" alt="Концепт-рендер турели Heavy v1.3" loading="lazy">
+  <figcaption>Концепт-рендер Heavy v1.3</figcaption>
+</figure>
       <figure class="shot">
   <img src="img/logo.png" alt="Логотип изделия" loading="lazy">
   <figcaption>Логотип изделия</figcaption>
@@ -90,6 +136,14 @@
     </div>
   </div>
 </section>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>Хотите следить за разработкой?</h2>
+    <a class="btn primary" href="journal.html">Журнал</a>
+    <a class="btn" href="contact.html">Связаться</a>
+  </div>
+</div>
 
 <footer>
   <div class="wrap">
