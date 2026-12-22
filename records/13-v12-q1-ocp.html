@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Плата v12: второй шунт и 150 тестов прошивки — 404tur</title>
+<meta name="description" content="Второй шунт 0,5 мОм и INA240A1 на верхний ключ Q1: OCP видит и тягу, и торможение. 60 компонентов, 44 цепи.">
+<link rel="icon" href="../img/logo_patch.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+        <span class="dev-timer">Чистое время разработки: <span data-dev-timer>…</span></span>
+      </span>
+    </a>
+    <nav><a href="../index.html">Главная</a><a href="../journal.html">Журнал</a><a href="../news.html">Новости</a><a href="../about.html">О проекте</a><a href="../contact.html">Связь</a><a class="lang" href="../en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<article class="record">
+  <div class="wrap narrow">
+    <a class="back" href="../journal.html">← Журнал</a>
+    <h1>Плата v12: второй шунт и 150 тестов прошивки</h1>
+    <time class="record-date">2026-12-22</time>
+    <p class="record-lead">Второй шунт 0,5 мОм и INA240A1 на верхний ключ Q1: OCP видит и тягу, и торможение. 60 компонентов, 44 цепи.</p>
+    <div class="record-body">
+<p>Раньше плата измеряла ток только через нижний ключ Q2. При активном торможении ток идёт через верхний ключ Q1 — и OCP его не видел. В v12 добавлен второй тракт: <strong>шунт R17 0,5 мОм</strong> в разрыв VBAT_SW→Q1.2 и <strong>INA240A1 U6</strong> с двунаправленной шкалой (середина 1,65 В, 10 мВ/А).</p>
+<h2>Что изменилось</h2>
+<table><thead><tr><th>Что</th><th>Было (v11)</th><th>Стало (v12)</th></tr></thead><tbody><tr><td>Компоненты</td><td>55</td><td><strong>60</strong></td></tr><tr><td>Цепи</td><td>39</td><td><strong>44</strong></td></tr><tr><td>Отверстия</td><td>195</td><td><strong>209</strong></td></tr><tr><td>Перемычки</td><td>87</td><td><strong>94</strong></td></tr></tbody></table>
+<p>COMP2 (PA3) ловит +120 А, COMP4 (PB0) — −120 А; оба идут на TIM1 BRK2. Коды ЦАП: 3537 и 559. Прошивочный модуль st_hal_pwm_g431 получил обработку B2IF, диагностику причины срабатывания и guard/rearm; <strong>150 host-тестов</strong> проходят.</p>
+<h2>Найдено при ревизии</h2>
+<p>Проверяющий нашёл, что у R17.1 нет медной дорожки — только тонкая перемычка JP6 от вывода драйвера U4.1. Поэтому до первого пуска обязательна медная шина 1,5–2,5 мм² напрямую от R17.1 к крупной площадке VBAT_SW. То же — для SHUNT_Q1_TOP (≈3 мОм) и SHUNT_TOP (0,86 мОм).</p>
+<h2>Честно о статусе</h2>
+<p>DRC: 593 предупреждения и 92 unconnected (все — проволочные перемычки), ошибок по меди 0; аудит CLEAN. Физически плата не изготовлялась. ±150 А при 0,5 мОм и 3,3 В недостижимы (≈130–135 А); стартовый порог ±120 А. Впереди — шины, стенд, калибровка и ARM-сборка.</p>
+</div>
+    <div class="record-nav"><a href="12-pcb-110x75.html">← Плата управления: 130×95 → 110×75 и почему DRC — не формальность</a><a href="01-start.html">С чего всё началось →</a></div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="../contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+<script src="../devtimer.js"></script>
+</body>
+</html>
