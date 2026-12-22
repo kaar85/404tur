@@ -1,16 +1,17 @@
 (function(){
-  var start = new Date("2026-12-17T12:39:04+03:00").getTime();
+  // Чистое время разработки: суммарная длительность кластеров активности
+  // (изменения файлов; разрыв > 30 минут = пауза). Обновляется скриптом
+  // tools/обновить_таймер_сайта.py, не тикает по календарю.
+  var ACTIVE_SECONDS = 74827;
+  var AS_OF = "2026-12-22 18:57";
   var ru = document.documentElement.lang !== "en";
-  function two(n){ return (n<10?"0":"")+n; }
-  function fmt(ms){
-    var t=Math.max(0,Math.floor(ms/1000));
-    var d=Math.floor(t/86400); t%=86400;
-    var h=Math.floor(t/3600), m=Math.floor(t%3600/60), s=t%60;
-    return ru ? (d+" дн "+two(h)+":"+two(m)+":"+two(s)) : (d+" d "+two(h)+":"+two(m)+":"+two(s));
+  function fmt(sec){
+    var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=sec%60;
+    return h+" ч "+((m<10?"0":"")+m)+" мин "+((s<10?"0":"")+s)+" с";
   }
-  function tick(){
-    var els=document.querySelectorAll("[data-dev-timer]");
-    for(var i=0;i<els.length;i++){ els[i].textContent=fmt(Date.now()-start); }
+  var els=document.querySelectorAll("[data-dev-timer]");
+  for(var i=0;i<els.length;i++){
+    els[i].textContent = fmt(ACTIVE_SECONDS);
+    els[i].title = (ru?"Чистое время работы; паузы >30 мин исключены; на ":"Active work time; pauses >30 min excluded; as of ")+AS_OF;
   }
-  tick(); setInterval(tick,1000);
 })();
