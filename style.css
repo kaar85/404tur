@@ -376,3 +376,7 @@ footer p { margin: 0 0 8px; max-width: 760px; }
   display: block; background: rgba(255, 107, 26, .10);
   border: 1px solid var(--accent2); color: var(--accent2);
 }
+
+.gallery.atelier { grid-template-columns: repeat(3, 1fr); }
+.gallery.atelier .shot img { background:#000; border-radius:10px; }
+@media (max-width:820px){ .gallery.atelier { grid-template-columns:1fr; } }
