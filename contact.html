@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Связь — 404tur</title>
+<meta name="description" content="Открытый проект автономной страйкбольной турели: машинное зрение, своя электроника, гирбокс M249.">
+<link rel="icon" href="img/logo_patch.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+      </span>
+    </a>
+    <nav><a href="index.html">Главная</a><a href="journal.html">Журнал</a><a href="news.html">Новости</a><a href="about.html">О проекте</a><a href="contact.html" class="active">Связь</a><a class="lang" href="en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<div class="hero small">
+  <div class="wrap">
+    <h1>Связаться с нами</h1>
+    <p>Вопрос, предложение или желание помочь — пишите.</p>
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <h2>Написать нам</h2>
+    <p class="lead">Заполните форму — сообщение придёт нам на почту.
+    Регистрация не нужна.</p>
+    <form class="fs-form" action="https://formspree.io/f/xqpbyyba"
+      method="POST">
+  <div class="fs-row">
+    <label>Ваше имя
+      <input type="text" name="name" maxlength="100"
+             placeholder="Как к вам обращаться">
+    </label>
+    <label>Электронная почта <span class="req">*</span>
+      <input type="email" name="email" required
+             placeholder="чтобы мы могли ответить">
+    </label>
+  </div>
+  <label>Тема
+    <input type="text" name="topic" maxlength="120"
+           placeholder="О чём вопрос">
+  </label>
+  <label>Сообщение <span class="req">*</span>
+    <textarea name="message" rows="7" required maxlength="2000"
+              placeholder="Опишите вопрос или предложение"></textarea>
+  </label>
+  <input type="text" name="_gotcha" class="hp" tabindex="-1"
+         autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="_subject" value="404tur: сообщение с сайта">
+  <input type="hidden" name="_next" value="https://kaar85.github.io/404tur/thanks.html">
+  <button type="submit" class="btn primary">Отправить</button>
+  <p class="fs-note">Отвечаем в течение нескольких дней. Поля со звёздочкой
+  обязательны.</p>
+</form>
+
+    <h2>Другие способы</h2>
+    <div class="contact-grid">
+      <a class="contact-card" href="https://github.com/kaar85/404tur/issues/new">
+        <h3>GitHub Issues</h3>
+        <p>Вопрос или предложение видно всем, ответ сохраняется.
+        Нужен аккаунт GitHub.</p>
+        <span class="more">Открыть Issues →</span>
+      </a>
+      <a class="contact-card" href="https://github.com/kaar85">
+        <h3>Профиль на GitHub</h3>
+        <p>Написать напрямую автору проекта.</p>
+        <span class="more">https://github.com/kaar85 →</span>
+      </a>
+      <a class="contact-card" href="mailto:kaar85@users.noreply.github.com">
+        <h3>Электронная почта</h3>
+        <p>Если не хотите регистрироваться на GitHub.</p>
+        <span class="more">kaar85@users.noreply.github.com →</span>
+      </a>
+    </div>
+
+    <h2>О чём можно написать</h2>
+    <ul class="features">
+      <li>Вопрос по проекту или техническому решению.</li>
+      <li>Предложение по механике, электронике или ПО.</li>
+      <li>Желание помочь: испытания, детали, опыт.</li>
+      <li>Сообщение об ошибке на сайте или в расчётах.</li>
+    </ul>
+
+    <p class="note">Чертежи, код и спецификация не публикуются.
+    Обсуждаем подходы и решения, но не выкладываем документацию.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arm-V определяет выстрел не по току — 404tur</title>
+<meta name="description" content="Разобрали инструкцию производителя. Нашли неожиданное: они измеряют просадку напряжения, а не ток.">
+<link rel="icon" href="../img/logo_patch.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+      </span>
+    </a>
+    <nav><a href="../index.html">Главная</a><a href="../journal.html">Журнал</a><a href="../news.html">Новости</a><a href="../about.html">О проекте</a><a href="../contact.html">Связь</a><a class="lang" href="../en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<article class="record">
+  <div class="wrap narrow">
+    <a class="back" href="../journal.html">← Журнал</a>
+    <h1>Arm-V определяет выстрел не по току</h1>
+    <time class="record-date">2026-12-21</time>
+    <p class="record-lead">Разобрали инструкцию производителя. Нашли неожиданное: они измеряют просадку напряжения, а не ток.</p>
+    <div class="record-body"><p>Мы изучали документацию Arm-V, чтобы понять, как делать свою электронику. И нашли неожиданное.</p>
+<h2>Что написано в их инструкции</h2>
+<blockquote>«В первую очередь анализируем величину <strong>средней просадки</strong>. При большом токе потребления, <strong>на аккумуляторе просаживается напряжение</strong>. Именно это мы видим на графике.»</blockquote>
+<p>То есть Arm-V измеряет <strong>просадку напряжения на аккумуляторе</strong> — а не ток через шунт. <strong>Шунта у них нет вообще.</strong></p>
+<h2>Четыре фазы цикла на их графике</h2>
+<p>Мы разобрали их график по пикселям и нашли подписи:</p>
+<ul><li>«момент <strong>реального выстрела</strong>»</li><li>«момент <strong>фиксации выстрела</strong> основным алгоритмом Arm-V pro»</li><li>«момент <strong>взвода пружины</strong>, нагрузка возрастает, мотор замедляется»</li><li>«момент <strong>холостого хода</strong> секторной шестерни, нагрузка пропадает»</li></ul>
+<p>Обратите внимание: «момент выстрела» и «момент фиксации» — <strong>разные точки</strong>. Алгоритм определяет выстрел с задержкой.</p>
+<h2>Что мы из этого взяли</h2>
+<p>Их метод <strong>зависит от ёмкости батареи</strong>: чем мощнее аккумулятор, тем меньше просадка и слабее признак. У нас планируется батарея 9–17 А·ч против их тестовых 2.5 А·ч — признак ослабнет в разы.</p>
+<p>Поэтому мы делаем <strong>шунт</strong> (не зависит от батареи) <strong>плюс</strong> просадку (для защиты аккумулятора, с их порогами 2 В и 5 В).</p>
+<h2>И важное предупреждение</h2>
+<p>В их инструкции дважды написано, что при неправильной полярности или отключении от компьютера <strong>устройство начинает стрелять само</strong>. Для нас это недопустимо: наш принцип — при неопределённости стрельба <strong>запрещена</strong>.</p></div>
+    <div class="record-nav"><a href="03-m249-problem.html">← Проблема M249 и как она решилась</a><a href="05-tappet-sensor.html">Датчик цикла: оптику заменили на магнит →</a></div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="../contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>

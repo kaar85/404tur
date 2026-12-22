@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404tur — autonomous airsoft turret</title>
+<meta name="description" content="Open project of an autonomous airsoft turret: machine vision, custom electronics, M249 gearbox.">
+<link rel="icon" href="../img/logo_patch.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="../img/logo_patch.png" alt="404tur logo" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Autonomous airsoft turret</small>
+      </span>
+    </a>
+    <nav><a href="index.html" class="active">Home</a><a href="journal.html">Journal</a><a href="news.html">News</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="lang" href="../index.html" title="Русский">RU</a></nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <img src="../img/logo.png" alt="404tur" class="hero-logo">
+    <h1>An autonomous turret<br>that <em>finds targets by itself</em></h1>
+    <p>Project ST-1: an airsoft turret built on an M249 gearbox with machine
+    vision, custom electronics and phone control. Here is how development
+    is going.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="journal.html">Read the journal</a>
+      <a class="btn" href="about.html">About the project</a>
+    </div>
+  </div>
+</div>
+
+<div class="ai-banner">
+  <div class="wrap">
+    <span class="ai-mark">AI</span>
+    <p><strong>This project is developed with maximum use of artificial
+    intelligence.</strong> AI performs calculations, designs electronics and
+    mechanics, writes firmware and checks its own solutions for errors.
+    The human sets tasks and makes decisions.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What it is</h2>
+    <p class="lead">The turret aims by itself, tells friend from foe, records
+    video and is controlled from an Android phone. Inside is a standard M249
+    gearbox and a custom control board. The project is open: we show the
+    process but do not publish drawings or specifications.</p>
+    <div class="table-scroll"><table><thead><tr><th>Parameter</th><th>Value</th><th>Note</th></tr></thead><tbody><tr><td>Muzzle energy</td><td><strong>up to 2.0 J</strong></td><td>0.30 g BB, adjustable</td></tr><tr><td>Muzzle velocity</td><td><strong>up to 460 FPS</strong></td><td>at 0.20 g</td></tr><tr><td>Detection range</td><td><strong>up to 70 m</strong></td><td>tracking without firing</td></tr><tr><td>Firing range</td><td><strong>up to 40 m</strong></td><td>minimum set by table</td></tr><tr><td>Minimum range</td><td><strong>from 5 m</strong></td><td>grows with energy</td></tr><tr><td>Rate of fire</td><td><strong>up to 900 rpm</strong></td><td>15 per second</td></tr><tr><td>Night range</td><td><strong>up to 25 m</strong></td><td>0.20 g, ≤105 m/s, 1.10 J</td></tr><tr><td>Hit threshold</td><td><strong>3–5 hits</strong></td><td>adjustable</td></tr><tr><td>Azimuth sector</td><td><strong>up to 180°</strong></td><td>horizontal</td></tr><tr><td>Elevation</td><td><strong>from −10° to +45°</strong></td><td>vertical</td></tr><tr><td>Aiming accuracy</td><td><strong>up to 0.2°</strong></td><td>per axis</td></tr><tr><td>Aiming speed</td><td><strong>up to 240 °/s</strong></td><td>azimuth</td></tr><tr><td>Slew time</td><td><strong>up to 1.5 s</strong></td><td>full sector</td></tr><tr><td>Hopper capacity</td><td><strong>up to 3500 BBs</strong></td><td>flat hopper with slope</td></tr><tr><td>Power</td><td><strong>3S, 11.1 V</strong></td><td>Li-Ion or LiPo</td></tr><tr><td>Battery life</td><td><strong>up to 8 h</strong></td><td>standby mode</td></tr><tr><td>Cradle weight</td><td><strong>up to 3 kg</strong></td><td>full hopper</td></tr><tr><td>Protection class</td><td><strong>up to IP65</strong></td><td>enclosure and optics</td></tr><tr><td>Operating temperature</td><td><strong>from −20 °C to +50 °C</strong></td><td>electronics</td></tr><tr><td>Aiming cameras</td><td><strong>2, global shutter</strong></td><td>wide and narrow</td></tr><tr><td>Surveillance camera</td><td><strong>1, IP</strong></td><td>with IR illuminator</td></tr><tr><td>Control channels</td><td><strong>4</strong></td><td>current, battery, gear, barrel</td></tr></tbody></table></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>How it looks</h2>
+    <p class="lead">Models are built in CAD. Shown are the enclosure, the
+    layout of units and the BB feed assembly.</p>
+    <div class="gallery">
+      <figure class="shot"><img src="../img/case_side.png" alt="Enclosure side view" loading="lazy"><figcaption>Enclosure: side view</figcaption></figure>
+      <figure class="shot"><img src="../img/case_front.png" alt="Enclosure front view" loading="lazy"><figcaption>Enclosure: front view</figcaption></figure>
+      <figure class="shot"><img src="../img/hopper_side.png" alt="Hopper" loading="lazy"><figcaption>BB hopper with sloped floor</figcaption></figure>
+      <figure class="shot"><img src="../img/throat.png" alt="Feed throat" loading="lazy"><figcaption>Feed throat with cut-off</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Development progress</h2>
+    <div class="status"><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Research and calculations</span>
+  <span class="step-mark">90%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Ballistics and vision</span>
+  <span class="step-mark">60%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">Safety firmware</span>
+  <span class="step-mark">70%</span>
+</div><div class="step done">
+  <span class="dot done"></span>
+  <span class="step-name">M249 gearbox dimensions</span>
+  <span class="step-mark">100%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Hopper and feed throat</span>
+  <span class="step-mark">60%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Own control board</span>
+  <span class="step-mark">35%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Axis mechanics</span>
+  <span class="step-mark">25%</span>
+</div><div class="step wip">
+  <span class="dot wip"></span>
+  <span class="step-name">Enclosure</span>
+  <span class="step-mark">15%</span>
+</div><div class="step todo">
+  <span class="dot todo"></span>
+  <span class="step-name">Android app</span>
+  <span class="step-mark">0%</span>
+</div><div class="step todo">
+  <span class="dot todo"></span>
+  <span class="step-name">Service software</span>
+  <span class="step-mark">0%</span>
+</div></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>News</h2>
+    <div class="news-item">
+  <time>2026-12-21</time>
+  <h3>Control board routing complete</h3>
+  <p>All nets routed: current sensing, active brake, sensors. Clearances verified numerically — no crossings between nets.</p>
+</div><div class="news-item">
+  <time>2026-12-21</time>
+  <h3>We will make the boards ourselves</h3>
+  <p>Tested the laser engraver: it does not cut copper, but replaces photolithography. Switched to larger packages — easier to solder.</p>
+</div><div class="news-item">
+  <time>2026-12-21</time>
+  <h3>Hopper is 40 mm lower</h3>
+  <p>The customer suggested accounting for gearbox vibration. Calculation confirmed: slope angle reduced from 30° to 12°.</p>
+</div>
+    <p style="margin-top:20px"><a class="link" href="news.html">All news →</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Open project. Drawings, code and specifications are not published.
+    Development is carried out with maximum use of artificial intelligence.</p>
+    <p class="foot-links"><a href="contact.html">Contact us</a> ·
+    <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>

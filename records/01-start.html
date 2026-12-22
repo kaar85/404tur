@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>С чего всё началось — 404tur</title>
+<meta name="description" content="Задача — автономная страйкбольная турель. Первые решения и рамки проекта.">
+<link rel="icon" href="../img/logo_patch.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="../index.html">
+      <img src="../img/logo_patch.png" alt="Логотип 404tur" class="brand-logo">
+      <span class="brand-text">
+        <strong>404tur</strong>
+        <small>Автономная страйкбольная турель</small>
+      </span>
+    </a>
+    <nav><a href="../index.html">Главная</a><a href="../journal.html">Журнал</a><a href="../news.html">Новости</a><a href="../about.html">О проекте</a><a href="../contact.html">Связь</a><a class="lang" href="../en/index.html" title="English">EN</a></nav>
+  </div>
+</header>
+
+<article class="record">
+  <div class="wrap narrow">
+    <a class="back" href="../journal.html">← Журнал</a>
+    <h1>С чего всё началось</h1>
+    <time class="record-date">2026-12-20</time>
+    <p class="record-lead">Задача — автономная страйкбольная турель. Первые решения и рамки проекта.</p>
+    <div class="record-body"><p>Проект начался с простого вопроса: можно ли сделать турель, которая <strong>сама</strong> находит цель, отличает своих от чужих и стреляет только тогда, когда это безопасно.</p>
+<h2>Что решили сразу</h2>
+<ul><li><strong>Донор — готовый гирбокс.</strong> Внутренности собирает заказчик, он страйкбольный техник. Наша зона — механика крепления, электроника и ПО.</li><li><strong>Две платформы:</strong> M249 и классический V2. Начали с M249.</li><li><strong>Управление — с Android-телефона</strong>, сразу полноценное, без промежуточных веб-версий.</li></ul>
+<h2>Рамки безопасности</h2>
+<p>Турель — это оружие. Поэтому с самого начала заложены жёсткие правила:</p>
+<ul><li>аппаратный разрыв цепи стрельбы, независимый от электроники;</li><li>большая красная кнопка выключения, доступная снаружи;</li><li>запрет стрельбы в голову — <strong>введён заказчиком</strong> и заложен в ПО;</li><li>при любой неопределённости (потеря связи, сбой датчика) — <strong>стрельба запрещена</strong>.</li></ul>
+<blockquote>Принцип, из которого выросло много решений: неопределённость = запрет стрельбы.</blockquote>
+<h2>Энергия</h2>
+<p>Заказчик выбрал <strong>2 Дж</strong> и шар <strong>0.30 г</strong>. Мы посчитали: при 2 Дж шар летит на <strong>87 м</strong>, при 3 Дж — на 95 м. То есть <strong>+8 метров за +50 % энергии</strong>, а риск попадания выше. Выбор 2 Дж оказался обоснованным.</p></div>
+    <div class="record-nav"><a href="11-motor-power.html">← Мотор не тянет: как расчёт изменил конструкцию</a><a href="02-camera.html">Почему обычная камера не подойдёт →</a></div>
+  </div>
+</article>
+
+<footer>
+  <div class="wrap">
+    <p>Открытый проект. Чертежи, код и спецификация не публикуются. Разработка ведётся с максимальным применением искусственного интеллекта.</p>
+    <p class="foot-links"><a href="../contact.html">Связаться с нами</a> · <a href="https://github.com/kaar85">GitHub</a></p>
+    <p class="copy">© 2026 404tur</p>
+  </div>
+</footer>
+</body>
+</html>
