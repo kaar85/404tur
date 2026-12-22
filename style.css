@@ -383,3 +383,6 @@ footer p { margin: 0 0 8px; max-width: 760px; }
 
 .dev-timer { color: var(--gray); font-size: 13px; margin-top: 6px; }
 .dev-timer span { color: var(--accent); font-variant-numeric: tabular-nums; }
+
+.brand-text .dev-timer { font-size: 11px; margin-top: 2px; white-space: nowrap; }
+@media (max-width: 520px){ .brand-text .dev-timer { white-space: normal; } }

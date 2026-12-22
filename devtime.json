@@ -1,1 +1,1 @@
-{"active_seconds": 74827, "pause_threshold_min": 30, "method": "file-mtime clusters", "as_of": "2026-12-22 18:57:03"}
+{"active_seconds": 74839, "clusters": 14, "pause_threshold_min": 30, "method": "file-mtime clusters", "as_of": "2026-12-22 18:57:15"}
