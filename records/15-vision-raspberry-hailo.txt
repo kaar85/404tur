@@ -1,0 +1,3 @@
+Raspberry Pi 5 + AI HAT+ (Hailo-8L): как мы выбирали вычислитель зрения
+
+AprilTag на CPU — основной канал; YOLO11n — на Hailo-8L; TFLite EfficientDet-Lite0 — только фоново. Виртуальный тест: CPU AprilTag + Hailo YOLO — p95 17.9 мс, 100 % кадров в срок 30 FPS. Ориентир заказа $361.95.
